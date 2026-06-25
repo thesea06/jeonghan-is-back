@@ -6,7 +6,7 @@
 body {
   background-color: #fdf0f5;
   color: #4b1528;
-  font-family: "Crafty Girls", cursive;
+  font-family: "Nunito", sans-serif;
 }
 .hero {
   display: flex;
@@ -16,6 +16,8 @@ body {
   padding: 48px 32px 36px;
   background: linear-gradient(160deg, #f9cfe2 0%, #fde8f1 60%, #fdf0f5 100%);
   border-bottom: 1px solid #f0b8d0;
+  width: 100%;
+  max-width: 100%;
 }
 
 .badge {
@@ -39,4 +41,130 @@ body {
 .hero h1 {
   font-size: 36px;
   color: #4b1528;
+}
+.message {
+  padding: 32px 28px;
+  border-bottom: 1px solid #f0b8d0;
+}
+
+.message-label {
+  color: #d4537e;
+  margin-bottom: 14px;
+}
+
+.message-card {
+  background: #fff;
+  border: 1px solid #f0b8d0;
+  border-radius: 14px;
+  padding: 20px 22px;
+  font-size: 20px;
+  line-height: 1.75;
+}
+.moments {
+  padding: 32px 28px;
+  border-bottom: 1px solid #f0b8d0;
+}
+
+.fav-moments {
+  color: #d4537e;
+  margin-bottom: 14px;
+}
+
+.moments img {
+  width: 30%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid #f0b8d0;
+  margin: 4px;
+}
+.playlists {
+  padding: 32px 28px;
+  border-bottom: 1px solid #f0b8d0;
+}
+
+.playlist-label {
+  color: #d4537e;
+  margin-bottom: 14px;
+}
+
+.playlist-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #f4c0d1;
+}
+
+.playlist-row:last-child {
+  border-bottom: none;
+}
+
+.track-num {
+  font-size: 13px;
+  color: #d4537e;
+  width: 18px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.track-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #4b1528;
+}
+
+.track-artist {
+  font-size: 13px;
+  color: #d4537e;
+  margin-top: 2px;
+}
+footer {
+  padding: 24px 28px;
+  text-align: center;
+  font-size: 13px;
+  color: #d4537e;
+  background: #f9cfe2;
+  border-top: 1px solid #f0b8d0;
+}
+
+footer strong {
+  color: #4b1528;
+}
+.hero,
+.message,
+.moments,
+.playlists {
+  max-width: 780px;
+  margin: 0 auto;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 26px;
+  }
+
+  .hero img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .moments img {
+    width: 45%;
+  }
+
+  .playlist-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  audio {
+    width: 100%;
+  }
+}
+.hero {
+  max-width: 100%;
+  margin: 0;
+  width: 100%;
 }
