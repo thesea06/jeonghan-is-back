@@ -3,3 +3,40 @@
 *::after {
   box-sizing: border-box;
 }
+body {
+  background-color: #fdf0f5;
+  color: #4b1528;
+  font-family: "Crafty Girls", cursive;
+}
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 48px 32px 36px;
+  background: linear-gradient(160deg, #f9cfe2 0%, #fde8f1 60%, #fdf0f5 100%);
+  border-bottom: 1px solid #f0b8d0;
+}
+
+.badge {
+  background: #f4c0d1;
+  color: #72243e;
+  font-size: 13px;
+  padding: 4px 14px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+.hero img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ed93b1;
+  margin-bottom: 16px;
+}
+
+.hero h1 {
+  font-size: 36px;
+  color: #4b1528;
+}
